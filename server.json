@@ -3,11 +3,12 @@
   "name": "io.github.theluckystrike/egg-prices-grocery-prices-mcp",
   "title": "Egg Prices and Grocery Prices MCP",
   "description": "US average price of eggs, beef, coffee, milk and other groceries by month from BLS, with history.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/egg-prices-grocery-prices-mcp",
     "source": "github"
   },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/egg-prices-grocery-prices-mcp/",
   "remotes": [
     {
       "type": "streamable-http",
